@@ -12,7 +12,7 @@ Java와 Spring Boot를 기반으로 백엔드 시스템을 개발하며, 제품�
 
 | Date | Company | Role |
 |---|---|---|
-| 2026.09 ~ Present | EXIMBAY | Product Engineer |
+| 2026.09.28 ~ 2026.03.27 | EXIMBAY | Product Engineer |
 
 ## Tech
 
